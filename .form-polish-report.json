@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "Spielorte": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten eines Spielorts mit Textfeldern, daher keine Formeln und keine sinnvollen Standardwerte."
+    },
+    "Veranstaltungen": {
+      "placeholders_set": 6,
+      "defaults_keys": [
+        "beginn"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es kein Datumspaar und keine Preis- oder Mengenkette gibt, nur Stammdaten einer Veranstaltung."
+    },
+    "Programmpunkte": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "zeitpunkt"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es kein Datumspaar und keine Mengen- oder Preisfelder gibt und maximale_plaetze nur eine Kapazität ohne Berechnungsbezug ist."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 6,
+      "defaults_keys": [
+        "anzahl_personen"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da die einzige numerische Verknüpfung (maximale Plätze) ein Limit und kein Preis oder Satz ist und keine Datumspaare existieren."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "programmuebersicht",
+      "component": "designed/Programmuebersicht",
+      "title": "Programm der Kulturtage",
+      "endpoints": [
+        {
+          "entity": "programmpunkte",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "titel",
+            "zeitpunkt",
+            "spielort",
+            "beschreibung"
+          ]
+        },
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "sparte",
+            "beginn",
+            "hauptspielort",
+            "beschreibung"
+          ]
+        },
+        {
+          "entity": "spielorte",
+          "op": "list",
+          "fields": [
+            "ortsname",
+            "strasse",
+            "hausnummer",
+            "postleitzahl",
+            "stadt",
+            "standort",
+            "barrierefreiheit"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      }
+    },
+    {
+      "slug": "anmeldung-veranstaltung",
+      "component": "designed/AnmeldungVeranstaltung",
+      "title": "Anmeldung zur Veranstaltung",
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "sparte",
+            "beschreibung",
+            "beginn",
+            "hauptspielort",
+            "maximale_plaetze",
+            "veranstalter"
+          ]
+        },
+        {
+          "entity": "programmpunkte",
+          "op": "list",
+          "fields": [
+            "titel",
+            "zeitpunkt",
+            "spielort",
+            "beschreibung",
+            "veranstaltung"
+          ]
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "anzahl_personen"
+          ],
+          "purpose": "availability",
+          "availability_fields": [
+            "veranstaltung",
+            "anzahl_personen"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "create",
+          "fields": [
+            "veranstaltung",
+            "vorname",
+            "nachname",
+            "email",
+            "anzahl_personen",
+            "anmerkung"
+          ],
+          "typed": [
+            "vorname",
+            "email",
+            "anzahl_personen",
+            "anmerkung"
+          ]
+        }
+      ],
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      },
+      "door_per_record": true
+    }
+  ]
+}

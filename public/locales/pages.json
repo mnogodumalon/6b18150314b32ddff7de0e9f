@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "en": {
+      "Alle Sparten": "All categories",
+      "Alle Veranstaltungen liegen hinter euch — danke fürs Organisieren!": "All events are behind you — thanks for organizing!",
+      "Als Nächstes: {0} — {1} stehen noch an.": "Up next: {0} — {1} still to come.",
+      "Anmeldelink & QR": "Registration link & QR",
+      "Anmeldung erfassen": "Record registration",
+      "Ausgebucht": "Fully booked",
+      "Ausgebucht: {0} — noch {1} freie Plätze in den übrigen Veranstaltungen.": "Fully booked: {0} — {1} spots still available in the other events.",
+      "Erste Veranstaltung anlegen": "Create first event",
+      "Fast voll": "Almost full",
+      "Freie Plätze": "Available spots",
+      "Keine Plätze mehr": "No spots left",
+      "Keine Veranstaltung passt zu diesem Filter.": "No event matches this filter.",
+      "Keine weiteren Programmpunkte geplant.": "No further program items scheduled.",
+      "Kommende Veranstaltungen": "Upcoming events",
+      "Lege die erste Veranstaltung der Kulturtage an.": "Create the first event of the Kulturtage.",
+      "Link & QR ausblenden": "Hide link & QR",
+      "Noch keine Veranstaltung angelegt.": "No events created yet.",
+      "Nächste Programmpunkte": "Next program items",
+      "Programmpunkt anlegen": "Create program item",
+      "Programmpunkte pro Spielort": "Program items per venue",
+      "Spielort": "Venue",
+      "Veranstaltung mit Programm anlegen": "Create event with program",
+      "{0} frei": "{0} available",
+      "{0} von {1} Plätzen belegt": "{0} of {1} spots taken"
+    }
+  },
+  "v": 1
+}
